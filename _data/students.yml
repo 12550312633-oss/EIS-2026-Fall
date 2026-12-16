@@ -14,14 +14,12 @@
 #
 # Allowed keys per student: name (required), github (required),
 # photo (required), nim (optional), note (optional).
-
 lecturer:
   - name: Muhammad Jazman, S.Kom., M.InfoSys.
     github: kampar
     # photo: lecturer.png
     photo: jazman_2008_256x256.png
     role: Lecturer / Dosen Pengampu
-
 students:
   # Example (copy this block for your own entry, keep the two-space indent
   # under "- name:" — but do NOT add another "students:" line):

@@ -90,7 +90,7 @@ Within about a minute, a **bot** reviews your PR:
 Once merged, GitHub Pages rebuilds the site and your photo appears under
 **Students**.
 
-## What you need import
+## What you need (at a glance)
 
 | Item | Value |
 |------|-------|

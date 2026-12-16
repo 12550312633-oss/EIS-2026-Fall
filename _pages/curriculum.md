@@ -56,7 +56,7 @@ levels, and assessment instruments.
 13. Change management, governance, and success/failure factors
 14. Emerging technologies: AI, IoT, and analytics in EIS
 15. Capstone project presentations
-16. Final exam review and wrap-up (**Final exam**
+16. Final exam review and wrap-up (**Final exam — Week 16**)
 
 ## Assessment & Grading
 

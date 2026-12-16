@@ -1,6 +1,5 @@
 # ------------------------------------------------------------------
 # English for Information Systems — 2026 | Student roster (source of truth for the Students page)
-#
 # HOW TO ADD YOURSELF (students):
 #   1. Fork this repository.
 #   2. Upload a square PNG avatar, EXACTLY 256x256 pixels, named
@@ -15,7 +14,6 @@
 #
 # Allowed keys per student: name (required), github (required),
 # photo (required), nim (optional), note (optional).
-# ------------------------------------------------------------------
 
 lecturer:
   - name: Muhammad Jazman, S.Kom., M.InfoSys.
@@ -32,6 +30,11 @@ students:
   #   photo: aisyahputri.png
   #   nim: "1215001001"
   #   note: Class representative
+  - name: Marsela Nur Zahrani Adma
+    github: marselanurzahraniadma
+    photo: marselanurzahraniadma.png
+    nim: "12550324967"
+    
   - name: An-Nisa Assyfa
     github: AN-NISA-ASSYFA
     photo: AN-NISA-ASSYFA.png

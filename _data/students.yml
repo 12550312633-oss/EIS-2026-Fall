@@ -5,8 +5,10 @@
 #   1. Fork this repository.
 #   2. Upload a square PNG avatar, EXACTLY 256x256 pixels, named
 #      <your-github-username>.png into:  assets/images/avatars/
-#   3. Append your entry to the "students:" list below using the
-#      exact same <your-github-username> and photo file name.
+#   3. Add ONE new list item under the EXISTING "students:" key below.
+#      Do NOT add a second "students:" line — just a new "- name:" block
+#      (copy the commented example). Use the exact same
+#      <your-github-username> and photo file name.
 #   4. Open a Pull Request. A bot validates your entry (name present,
 #      PNG is 256x256) and merges it automatically. The site then
 #      rebuilds and your photo + name appear on the Students page.
@@ -22,14 +24,10 @@ lecturer:
     role: Lecturer / Dosen Pengampu
 
 students:
+  # Example (copy this block for your own entry, keep the two-space indent
+  # under "- name:" — but do NOT add another "students:" line):
   # - name: Aisyah Putri
   #   github: aisyahputri
   #   photo: aisyahputri.png
   #   nim: "1215001001"
   #   note: Class representative
-
-students:
-  - name: Rizky Ramadhan
-    github: rizkyrama
-    photo: rizkyrama.png
-    nim: "1215002020"

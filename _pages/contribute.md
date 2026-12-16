@@ -51,18 +51,19 @@ python -c "from PIL import Image; im=Image.open('me.jpg').convert('RGB').resize(
 
 ### 3. Edit `_data/students.yml`
 
-On your fork, open `_data/students.yml` and add your entry to the `students:`
-list. The allowed keys are `name`, `github`, `photo` (all required) and `nim`,
-`note` (optional):
+On your fork, open `_data/students.yml` and add **one new list item** under the
+existing `students:` key. Do **not** add another `students:` line — just append
+a `- name:` block like the example. The allowed keys are `name`, `github`,
+`photo` (all required) and `nim`, `note` (optional):
 
 ```yaml
 students:
-  # example (replace with your own):
-  - name: Aisyah Putri
-    github: aisyahputri
-    photo: aisyahputri.png
-    nim: "1215001001"
-    note: Class representative
+  # ---- existing students stay above ----
+  - name: Aisyah Putri          # your full name as it should appear
+    github: aisyahputri         # your GitHub username
+    photo: aisyahputri.png      # must equal <github>.png
+    nim: "1215001001"           # optional
+    note: Class representative  # optional
 ```
 
 - `name` → your full name as it should appear on the site.

@@ -137,6 +137,17 @@ def main():
 
         with open(yml_dest, encoding="utf-8") as f:
             yaml_text = f.read()
+
+        # Guard against duplicate top-level `students:` keys. YAML (and Jekyll)
+        # keep only the LAST duplicate key, silently dropping earlier students.
+        students_keys = re.findall(r"(?m)^students:\s*$", yaml_text)
+        if len(students_keys) > 1:
+            raise Fail(
+                "The `students:` key appears more than once in "
+                f"`{ALLOWED_DATA}`. Add your entry as a new `- name:` list item "
+                "under the existing `students:` key — do NOT add another "
+                "`students:` line (duplicate keys silently drop other students).")
+
         entries = parse_entries(yaml_text)
         # lecturer entries carry a `role`; the students list does not
         students = [e for e in entries if not e.get("role")]

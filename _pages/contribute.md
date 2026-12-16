@@ -11,7 +11,7 @@ permalink: /pages/contribute/
 This page is a public GitHub repository, so **you fork it, edit two small
 things, and open a Pull Request (PR)**. A bot checks your submission and, if it
 is valid, **merges it automatically**. The website then rebuilds and your photo
-appears on the [Students](/pages/students/) page.
+appears on the [Students]({{ '/pages/students/' | relative_url }}) page.
 
 ## Requirements (what the bot checks)
 
@@ -76,7 +76,7 @@ Base: `sifsuska/EIS-2026-Fall` branch `main`, compare: your fork's `main`.
 
 > Bonus: genuine, honest use of AI tools in assignments is welcome — but do not
 > use them to bypass learning; see the academic-integrity note on the
-> [Curriculum](/pages/curriculum/) page.
+> [Curriculum]({{ '/pages/curriculum/' | relative_url }}) page.
 
 ### 5. The bot does the rest
 

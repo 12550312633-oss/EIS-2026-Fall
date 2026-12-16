@@ -61,7 +61,7 @@ assessment components to CLO achievement:
 
 A student is deemed to have **passed** the course when the weighted, CLO-aligned
 score reaches the institutional threshold (see grade scale on the
-[Curriculum](/pages/curriculum/) page) and the midterm/final requirements are met.
+[Curriculum]({{ '/pages/curriculum/' | relative_url }}) page) and the midterm/final requirements are met.
 
 ## Assessment Rubric (Project — CLO-5 presentation, 0–100)
 

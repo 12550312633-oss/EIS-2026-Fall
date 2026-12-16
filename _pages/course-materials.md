@@ -57,17 +57,17 @@ Use this section to quickly navigate everything on this site and the supporting
 materials:
 
 - **📋 Curriculum** — outcomes, topics, grading
-  → [View](/pages/curriculum/)
+  → [View]({{ '/pages/curriculum/' | relative_url }})
 - **🗓️ RPS** — week-by-week learning plan
-  → [View](/pages/rps/)
+  → [View]({{ '/pages/rps/' | relative_url }})
 - **🎯 OBE** — CLO–PLO mapping & rubrics
-  → [View](/pages/obe/)
+  → [View]({{ '/pages/obe/' | relative_url }})
 - **📅 Schedule** — timetable & exam weeks
-  → [View](/pages/schedule/)
+  → [View]({{ '/pages/schedule/' | relative_url }})
 - **👥 Students** — class roster
-  → [View](/pages/students/)
+  → [View]({{ '/pages/students/' | relative_url }})
 - **➕ Add Yourself** — how to join the roster via PR
-  → [View](/pages/contribute/)
+  → [View]({{ '/pages/contribute/' | relative_url }})
 
 ### Reading Delivery & Archive
 

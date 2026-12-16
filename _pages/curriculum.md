@@ -36,7 +36,7 @@ Upon successful completion of this course, students will be able to:
 | CLO-4 | Apply modeling and configuration skills to design or configure representative enterprise system scenarios. | PLO-7 |
 | CLO-5 | Communicate EIS analysis and recommendations effectively in written reports and presentations. | PLO-4, PLO-6 |
 
-See the [OBE page](/pages/obe/) for detailed CLO–PLO mapping, Bloom's taxonomy
+See the [OBE page]({{ '/pages/obe/' | relative_url }}) for detailed CLO–PLO mapping, Bloom's taxonomy
 levels, and assessment instruments.
 
 ## Topics Covered

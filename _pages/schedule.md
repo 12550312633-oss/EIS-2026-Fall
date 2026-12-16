@@ -41,7 +41,7 @@ permalink: /pages/schedule/
 - **Frequency:** one 3-SKS session per week (150 minutes), plus self-directed work.
 - **Room & time:** to be announced on the first meeting (see LMS / class group).
 - **Materials** for each session are published on the
-  [Course Materials](/pages/course-materials/) page before the relevant week.
+  [Course Materials]({{ '/pages/course-materials/' | relative_url }}) page before the relevant week.
 
 ## Important Milestones
 

@@ -83,4 +83,4 @@ permalink: /pages/rps/
 | CLO-5 | Project presentation | 10% |
 
 Details of the grading rubric per instrument are on the
-[OBE page](/pages/obe/).
+[OBE page]({{ '/pages/obe/' | relative_url }}).

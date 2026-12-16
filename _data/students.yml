@@ -27,8 +27,8 @@ lecturer:
 students:
   # Example (copy this block for your own entry, keep the two-space indent
   # under "- name:" — but do NOT add another "students:" line):
-  # - name: Aisyah Putri
-  #   github: aisyahputri
-  #   photo: aisyahputri.png
-  #   nim: "1215001001"
-  #   note: Class representative
+  - name: Revy Indah Agustin
+    github: revyindahagustin
+    photo: revyindahagustin.png
+    nim: "12550322928"
+  

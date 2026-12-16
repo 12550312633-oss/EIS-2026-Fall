@@ -29,12 +29,7 @@ students:
     github: revyindahagustin
     photo: revyindahagustin.png
     nim: "12550322928"
-
   
-  - name: Yoga Pangestu Winardi
-    github: YogaPangestuWinardi
-    photo: YogaPangestuWinardi.png
-    nim: "12550312388"
   # - name: Aisyah Putri
   #   github: aisyahputri
   #   photo: aisyahputri.png
@@ -54,4 +49,8 @@ students:
     photo: AN-NISA-ASSYFA.png
     nim: "12550321696"
 
-    
+  - name: Naurah Zahwa Istiqoomah
+    github: NaurahZahwaIstiqoomah
+    photo: NaurahZahwaIstiqoomah.png
+    nim: "12550323032"
+

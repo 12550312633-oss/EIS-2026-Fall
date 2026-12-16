@@ -27,3 +27,9 @@ students:
   #   photo: aisyahputri.png
   #   nim: "1215001001"
   #   note: Class representative
+
+students:
+  - name: Rizky Ramadhan
+    github: rizkyrama
+    photo: rizkyrama.png
+    nim: "1215002020"

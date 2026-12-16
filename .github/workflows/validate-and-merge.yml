@@ -35,26 +35,33 @@ jobs:
       - name: Run roster validation (API-based, no PR code executed)
         id: validate
         shell: bash
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
+          set +e
           REPO="${{ github.repository }}"
           PR="${{ github.event.pull_request.number || inputs.pr_number || 0 }}"
           if [ "$PR" = "0" ]; then
             echo "No pull request context (manual dispatch) — nothing to validate."
             echo "status=NOOP" >> "$GITHUB_OUTPUT"
-            echo "NOOP" > /tmp/valstatus
             echo "body=Manual dispatch without a pull request; nothing to do." >> "$GITHUB_OUTPUT"
             exit 0
           fi
           report="$( python3 scripts/validate_student.py --repo "$REPO" --pr "$PR" )"
+          rc=$?
           status="$( echo "$report" | head -n1 )"
           body="$( echo "$report" | tail -n +2 )"
+          echo "----- validation output (rc=$rc) -----"
+          echo "$report"
+          echo "-------------------------------------"
+          # Normalise any non-VALID outcome to INVALID so the comment step runs.
+          if [ "$status" != "VALID" ]; then status="INVALID"; fi
           echo "status=$status" >> "$GITHUB_OUTPUT"
           {
             echo 'body<<EOF'
             echo "$body"
             echo "EOF"
           } >> "$GITHUB_OUTPUT"
-          echo "$report"
           echo "Validation status: $status"
 
       # Comment the outcome on the PR (safe — only used when there is a PR).

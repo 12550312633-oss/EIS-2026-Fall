@@ -1,0 +1,29 @@
+# ------------------------------------------------------------------
+# EIS 2026 — Fall | Student roster (source of truth for the Students page)
+#
+# HOW TO ADD YOURSELF (students):
+#   1. Fork this repository.
+#   2. Upload a square PNG avatar, EXACTLY 256x256 pixels, named
+#      <your-github-username>.png into:  assets/images/avatars/
+#   3. Append your entry to the "students:" list below using the
+#      exact same <your-github-username> and photo file name.
+#   4. Open a Pull Request. A bot validates your entry (name present,
+#      PNG is 256x256) and merges it automatically. The site then
+#      rebuilds and your photo + name appear on the Students page.
+#
+# Allowed keys per student: name (required), github (required),
+# photo (required), nim (optional), note (optional).
+# ------------------------------------------------------------------
+
+lecturer:
+  - name: Muhammad Jazman, S.Kom., M.InfoSys.
+    github: kampar
+    photo: lecturer.png
+    role: Lecturer / Dosen Pengampu
+
+students:
+  # - name: Aisyah Putri
+  #   github: aisyahputri
+  #   photo: aisyahputri.png
+  #   nim: "1215001001"
+  #   note: Class representative

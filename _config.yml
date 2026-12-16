@@ -1,0 +1,52 @@
+# Site configuration
+title: "EIS 2026 — Fall"
+email: "jazman@uin-suska.ac.id"
+description: >-
+  Enterprise Information Systems (EIS) — Fall 2026. Classroom site with
+  curriculum, RPS (OBE), class schedule, course materials, and student roster.
+baseurl: "/EIS-2026-Fall"   # project site under the org's GH Pages
+url: "https://sifsuska.github.io"
+github_username: sifsuska
+
+# Course metadata (overrides site title where convenient)
+course:
+  code: "SIF-6203"
+  title: "Enterprise Information Systems"
+  semester: "Ganjil (Fall) 2026 / 2027"
+  credits: "3 SKS"
+  lecturer: "Muhammad Jazman, S.Kom., M.InfoSys."
+  department: "Sistem Informasi"
+  faculty: "Sains dan Teknologi"
+  institution: "Universitas Islam Negeri Sultan Syarif Kasim Riau (UIN Suska Riau)"
+  contact: "muhammad.jazman@uin-suska.ac.id"
+
+# Build settings
+markdown: kramdown
+theme: null
+plugins: []
+
+# Collections
+collections:
+  pages:
+    output: true
+
+# Collections / defaults
+defaults:
+  - scope:
+      path: ""
+    values:
+      layout: "default"
+  - scope:
+      path: "_pages"
+    values:
+      layout: "default"
+
+# Don't publish to Jekyll the files GitHub Actions uses
+exclude:
+  - README.md
+  - CONTRIBUTING.md
+  - scripts
+  - .github
+  - Gemfile
+  - Gemfile.lock
+  - vendor

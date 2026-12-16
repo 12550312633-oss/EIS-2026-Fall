@@ -1,0 +1,41 @@
+---
+---
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ page.title }} — {{ site.title | escape }}</title>
+  <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap">
+      <div class="brand">
+        <a href="{{ '/' | relative_url }}">{{ site.title | escape }}</a>
+        <span class="subtitle">{{ site.course.code }} · {{ site.course.title }}</span>
+      </div>
+      <nav class="site-nav">
+        <a href="{{ '/' | relative_url }}">Home</a>
+        <a href="{{ '/pages/curriculum/' | relative_url }}">Curriculum</a>
+        <a href="{{ '/pages/rps/' | relative_url }}">RPS</a>
+        <a href="{{ '/pages/obe/' | relative_url }}">OBE</a>
+        <a href="{{ '/pages/schedule/' | relative_url }}">Schedule</a>
+        <a href="{{ '/pages/course-materials/' | relative_url }}">Course Materials</a>
+        <a href="{{ '/pages/students/' | relative_url }}">Students</a>
+        <a href="{{ '/pages/contribute/' | relative_url }}">Add Yourself</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="site-main wrap">
+    {{ content }}
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>{{ site.course.institution }} · {{ site.course.department }} · Fall 2026</p>
+    </div>
+  </footer>
+</body>
+</html>

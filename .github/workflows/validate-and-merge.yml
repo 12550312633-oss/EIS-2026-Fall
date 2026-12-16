@@ -1,0 +1,93 @@
+name: Validate & Auto-merge Roster PR
+
+# Runs on pull_request_target so it receives write-level permissions on the
+# base repo (needed to merge fork PRs). SECURITY: never execute untrusted PR
+# content here. We check out the BASE version of our own validation script and
+# only READ the PR's yml + png files with it — we never run the PR's code.
+on:
+  pull_request_target:
+    types: [opened, synchronize, reopened]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: write
+  actions: read
+
+jobs:
+  validate-and-merge:
+    runs-on: ubuntu-latest
+    steps:
+      # 1. Check out BASE branch (our code + script = trusted).
+      - name: Checkout base (trusted)
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.pull_request.base.sha || 'main' }}
+
+      # 2. Check out the PR head into a SEPARATE path (READ-ONLY use only).
+      #    The base validation script reads the student's yml + png from here.
+      - name: Checkout PR head (read-only)
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.pull_request.head.sha }}
+          path: pr-head
+          fetch-depth: 0
+
+      # 3. Run the (trusted, base) validation script.
+      - name: Run roster validation
+        id: validate
+        shell: bash
+        run: |
+          REPO="${{ github.repository }}"
+          PR="${{ github.event.pull_request.number }}"
+          report="$( python3 scripts/validate_student.py --repo "$REPO" --pr "$PR" --workspace "$PWD/pr-head" )"
+          status="$( echo "$report" | head -n1 )"
+          body="$( echo "$report" | tail -n +2 )"
+          if [ "$status" = "VALID" ]; then
+            echo "status=VALID" >> "$GITHUB_OUTPUT"
+            echo "VALID" > /tmp/valstatus
+          else
+            echo "status=INVALID" >> "$GITHUB_OUTPUT"
+            echo "INVALID" > /tmp/valstatus
+          fi
+          {
+            echo 'body<<EOF'
+            echo "$body"
+            echo "EOF"
+          } >> "$GITHUB_OUTPUT"
+          echo "Validation status: $status"
+
+      # 4. Comment the outcome on the PR.
+      - name: Comment result
+        uses: actions/github-script@v7
+        env:
+          VAL_STATUS: ${{ steps.validate.outputs.status }}
+          VAL_BODY: ${{ steps.validate.outputs.body }}
+        with:
+          script: |
+            const { issue: { number: pr }, repo: { owner, repo } } = context;
+            const status = process.env.VAL_STATUS;
+            const body = (process.env.VAL_BODY || '').trim();
+            let comment;
+            if (status === 'VALID') {
+              comment = '## ✅ Roster PR merged\n\nYour entry passed all checks and was **merged automatically**. The site rebuilds on its own and your photo will appear on the [Students page](https://' + owner + '.github.io/' + repo + '/pages/students/). Thank you!';
+            } else {
+              comment = '## ❌ Roster PR not merged — please fix\n\nYour pull request does not meet the automatic merge rules yet. Fix the items below and push again (the check re-runs automatically):\n\n```\n' + (body || 'validation failed with no details') + '\n```\n\n**Reminder of the rules:**\n1. Change **only** `_data/students.yml` and your avatar PNG.\n2. Add your `name`, `github`, `photo` to the `students:` list.\n3. PNG must be **exactly 256×256 px** and named `<your-github-username>.png`.\n\nFull guide: `_pages/contribute.md` (also on the live site).';
+            }
+            await github.rest.issues.createComment({ owner, repo, issue_number: pr, body: comment });
+
+      # 5. Auto-merge when valid.
+      - name: Auto-merge the PR
+        if: steps.validate.outputs.status == 'VALID'
+        shell: bash
+        run: |
+          PR="${{ github.event.pull_request.number }}"
+          state="$( gh pr view "$PR" --repo "${{ github.repository }}" --json state --jq .state )"
+          if [ "$state" = "OPEN" ]; then
+            gh pr merge "$PR" --repo "${{ github.repository }}" --merge --delete-branch=false
+            echo "Merged PR #$PR"
+          else
+            echo "PR #$PR is not open (state=$state), not merging."
+          fi
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}

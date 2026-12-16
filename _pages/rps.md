@@ -43,7 +43,7 @@ permalink: /pages/rps/
 
 | Week | CLO | Topic | Learning Activity | Assessment |
 |:----:|:---:|-------|-------------------|------------|
-| 1 | CLO-1 | Introduction to Enterprise Information Systems; course orientation & syllabus | Lecture, class discussion | Pre-test quiz |
+| 1 | CLO-1 | Introduction to English for Information Systems; course orientation & syllabus | Lecture, class discussion | Pre-test quiz |
 | 2 | CLO-1 | Business processes, functional areas, and value chains | Lecture, mini-case | Assignment 1 |
 | 3 | CLO-2 | ERP fundamentals: modules, architecture & integration | Lecture, demo | Quiz |
 | 4 | CLO-2 | ERP implementation lifecycle; project management & methodologies | Case study discussion | Assignment 2 |

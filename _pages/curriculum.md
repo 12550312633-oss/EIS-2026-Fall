@@ -4,13 +4,13 @@ title: Curriculum
 permalink: /pages/curriculum/
 ---
 
-# Curriculum — Enterprise Information Systems
+# Curriculum — English for Information Systems
 
 <p class="subtitle-line">{{ site.course.code }} · {{ site.course.credits }} · {{ site.course.semester }}</p>
 
 ## Course Description
 
-Enterprise Information Systems (EIS, {{ site.course.code }}) introduces the
+English for Information Systems ({{ site.course.code }}) introduces the
 design, implementation, and management of information systems that support
 business processes across an entire organization. The course covers enterprise
 resource planning (ERP), customer relationship management (CRM), supply chain
@@ -30,7 +30,7 @@ Upon successful completion of this course, students will be able to:
 
 | # | CLO | Mapping to PLO |
 |---|-----|----------------|
-| CLO-1 | Explain the concepts, architectures, and business value of enterprise information systems (ERP, CRM, SCM, BI). | PLO-1 |
+| CLO-1 | Explain the concepts, architectures, and business value of information systems (ERP, CRM, SCM, BI). | PLO-1 |
 | CLO-2 | Analyze how enterprise systems integrate business processes across functional areas. | PLO-2 |
 | CLO-3 | Evaluate enterprise system selection, implementation, and change-management strategies. | PLO-5 |
 | CLO-4 | Apply modeling and configuration skills to design or configure representative enterprise system scenarios. | PLO-7 |

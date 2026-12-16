@@ -1,6 +1,6 @@
 ---
 name: Add student to roster
-about: Add your name and photo to the EIS Fall 2026 class roster
+about: Add your name and photo to the English for Information Systems 2026 class roster
 title: "Add student: <Your Name>"
 labels: roster
 assignees: ''

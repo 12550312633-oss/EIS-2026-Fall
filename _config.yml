@@ -1,8 +1,8 @@
 # Site configuration
-title: "EIS 2026 — Fall"
+title: "English for Information Systems — 2026"
 email: "jazman@uin-suska.ac.id"
 description: >-
-  Enterprise Information Systems (EIS) — Fall 2026. Classroom site with
+  English for Information Systems (PSI221309) — Fall 2026. Classroom site with
   curriculum, RPS (OBE), class schedule, course materials, and student roster.
 baseurl: "/EIS-2026-Fall"   # project site under the org's GH Pages
 url: "https://sifsuska.github.io"
@@ -10,8 +10,8 @@ github_username: sifsuska
 
 # Course metadata (overrides site title where convenient)
 course:
-  code: "SIF-6203"
-  title: "Enterprise Information Systems"
+  code: "PSI221309"
+  title: "English for Information Systems"
   semester: "Ganjil (Fall) 2026 / 2027"
   credits: "3 SKS"
   lecturer: "Muhammad Jazman, S.Kom., M.InfoSys."

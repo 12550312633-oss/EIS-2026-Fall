@@ -4,7 +4,7 @@ title: Class Schedule
 permalink: /pages/schedule/
 ---
 
-# Class Schedule — EIS Fall 2026
+# Class Schedule — English for Information Systems 2026
 
 <p class="subtitle-line">16-week semester · {{ site.course.code }} · {{ site.course.title }}</p>
 

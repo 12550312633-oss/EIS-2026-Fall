@@ -1,6 +1,6 @@
-# EIS 2026 — Fall
+# English for Information Systems — 2026
 
-**Enterprise Information Systems (SIF-6203)** — the public
+**English for Information Systems (PSI221309)** — the public
 classroom site for the Fall 2026 offering, built with **Jekyll** and published
 on **GitHub Pages**.
 
@@ -8,8 +8,8 @@ on **GitHub Pages**.
 
 | | |
 |---|---|
-| Course | Enterprise Information Systems |
-| Code | SIF-6203 · 3 SKS |
+| Course | English for Information Systems |
+| Code | PSI221309 · 3 SKS |
 | Semester | Ganjil (Fall) 2026 / 2027 |
 | Lecturer | Muhammad Jazman, S.Kom., M.InfoSys. |
 | Institution | UIN Sultan Syarif Kasim Riau — Sistem Informasi |

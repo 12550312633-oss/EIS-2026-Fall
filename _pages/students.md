@@ -4,7 +4,7 @@ title: Students
 permalink: /pages/students/
 ---
 
-# Class Roster — EIS Fall 2026
+# Class Roster — English for Information Systems 2026
 
 <p class="subtitle-line">
   {{ site.course.code }} · {{ site.course.title }} · {{ site.course.lecturer }}

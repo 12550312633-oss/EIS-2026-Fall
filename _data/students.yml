@@ -146,12 +146,12 @@ students:
     photo: gitaalfiana.png
     nim: "12550322792"
 
-    name: Abdiel Maulana Zulfan
+  - name: Abdiel Maulana Zulfan
     github: AbdielMaulanaZulfan
     photo: AbdielMaulanaZulfan.png
     nim: "12550314959"
 
-    name: Candra Pratama
+  - name: Candra Pratama
     github: candrapratama-sif
     photo: candrapratama.png
     nim: "12550312569"
